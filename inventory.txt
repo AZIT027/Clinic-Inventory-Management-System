@@ -1,0 +1,4 @@
+MED001|Amoxicillin|47|Antibiotic
+MED002|Paracetamol|120|Analgesic
+MED003|Insulin|25|Hormone
+MED004|Ibuprofen|60|Analgesic
